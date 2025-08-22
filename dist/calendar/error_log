@@ -1,0 +1,15 @@
+[25-Jan-2024 04:45:41 America/Boise] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'jorimnet_intranet.birthday' doesn't exist in /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php:5
+Stack trace:
+#0 /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php(5): mysqli->query('SELECT file_nam...')
+#1 {main}
+  thrown in /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php on line 5
+[25-Jan-2024 04:45:49 America/Boise] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'jorimnet_intranet.birthday' doesn't exist in /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php:5
+Stack trace:
+#0 /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php(5): mysqli->query('SELECT file_nam...')
+#1 {main}
+  thrown in /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php on line 5
+[25-Jan-2024 04:45:54 America/Boise] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'jorimnet_intranet.birthday' doesn't exist in /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php:5
+Stack trace:
+#0 /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php(5): mysqli->query('SELECT file_nam...')
+#1 {main}
+  thrown in /home1/jorimnet/public_html/randomgroup-jorim-net/dist/calendar/birthday.php on line 5

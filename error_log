@@ -1,0 +1,6 @@
+[01-Sep-2024 05:01:35 America/Boise] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home1/jorimnet/public_html/randomgroup-jorim-net/connection.php:10
+Stack trace:
+#0 /home1/jorimnet/public_html/randomgroup-jorim-net/connection.php(10): mysqli->__construct('localhost', 'jorimnet_intran...', 'jorimnet_intran...', 'jorimnet_intran...')
+#1 /home1/jorimnet/public_html/randomgroup-jorim-net/index.php(255): include('/home1/jorimnet...')
+#2 {main}
+  thrown in /home1/jorimnet/public_html/randomgroup-jorim-net/connection.php on line 10
